@@ -357,10 +357,6 @@ https://gemini.google.com/
 
 https://zenn.dev/safubuki/articles/turtle-20250502-gem
 
-Googleの動画生成AI「Veo2」は、Geminiなど、私たちが普段利用しているGoogleのプラットフォームから手軽に試せます。基本的な操作はシンプルですが、いくつかのコツを押さえることで、より魅力的な動画を作成できます。この記事では、Geminiの強力なカスタマイズ機能「Gem」を活用した動画生成テクニックなど、実践的な内容を解説しています。
-
-https://zenn.dev/safubuki/articles/turtle-20250417-veo2
-
 GitHub CopilotというAIを利用したコーディングツールの記事です。プログラミングに興味がある方は、こちらの記事も読んでみてください。AIをうまく活用すると、開発速度が劇的に改善します。
 
 https://zenn.dev/safubuki/articles/turtle-20240223-gitcopilot
@@ -375,9 +371,11 @@ https://zenn.dev/safubuki/articles/turtle-20260705-scripted-skillgen
 更新履歴は折りたたみ表示にしています。
 確認したい場合は、以下のバーをクリック（タップ）してください。
 
-:::details 更新履歴（最終更新日：2026/07/09）
+:::details 更新履歴（最終更新日：2026/08/18）
 **更新履歴**
 
+- **2026/08/18**
+  関連リンクの更新（リンクの削除）
 - **2026/07/09**
   関連リンクに記事を追加
 - **2025/12/20**
